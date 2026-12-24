@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Superfly</string>
+
+    <string name="service_summary">Lets Superfly see your screen and tap, type and scroll for you</string>
+    <string name="service_description">Superfly uses this to read what’s on screen and to tap, type and scroll in your apps when you ask it to.\n\nIt only looks at your screen during a session, which starts when you tap the floating button or open Superfly as your digital assistant. During a session, your screen, your voice and the names of your apps are sent to Google’s Gemini. Touch the screen at any time to take back control.</string>
+
+    <string name="setup_tagline">Say it, and Superfly does it in your apps.</string>
+    <string name="step_key">Gemini API key</string>
+    <string name="step_key_help">With a free key, Google may use and review what Superfly sends, including your screen. Paid keys are private.</string>
+    <string name="step_key_hint">Paste your key</string>
+    <string name="step_key_save">Save key</string>
+    <string name="step_key_checking">Checking…</string>
+    <string name="step_key_malformed">That doesn’t look like a key. Copy it again from Google AI Studio.</string>
+    <string name="step_key_get">Get a key</string>
+    <string name="step_key_replace">Replace key</string>
+    <string name="step_mic">Microphone</string>
+    <string name="step_mic_help">Needed to talk to Superfly. Without it you can still type.</string>
+    <string name="step_mic_action">Allow microphone</string>
+    <string name="step_control">Screen control</string>
+    <string name="step_control_help">In Accessibility settings, choose Superfly and turn it on.</string>
+    <string name="step_control_restricted">Greyed out? In App info, tap ⋮, then “Allow restricted settings”.</string>
+    <string name="step_control_action">Open settings</string>
+    <string name="step_control_app_info">App info</string>
+    <string name="step_done">Done</string>
+    <string name="step_to_do">To do</string>
+    <string name="ready_title">You’re set</string>
+    <string name="ready_body">Open any app, tap the floating button and say “Turn on dark mode”.</string>
+    <string name="step_assist">Power button <small>(optional)</small></string>
+    <string name="step_assist_help">Make Superfly your digital assistant to start and end it by holding the power button.</string>
+    <string name="step_assist_action">Choose assistant</string>
+
+    <string name="bubble_start">Start Superfly</string>
+    <string name="mute">Mute microphone</string>
+    <string name="unmute">Unmute microphone</string>
+    <string name="type_instead">Type a request</string>
+    <string name="end_session">End session</string>
+    <string name="send">Send request</string>
+    <string name="close_text">Close text</string>
+    <string name="input_hint">What should I do?</string>
+
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_listening">Listening</string>
+    <string name="status_muted">Type a request</string>
+    <string name="status_mic_blocked">The microphone is turned off or in use. You can still type.</string>
+    <string name="status_taken_over">You have control. Ask again to continue.</string>
+
+    <string name="review_allow">Allow</string>
+    <string name="review_deny">Don’t allow</string>
+
+    <string name="error_no_key">Add your Gemini API key first</string>
+    <string name="error_connection">Couldn’t reach Gemini. Check your connection and try again.</string>
+    <string name="error_rejected">Gemini ended the session: %1$s</string>
+    <string name="ended_idle">Session ended after 3 quiet minutes</string>
+</resources>

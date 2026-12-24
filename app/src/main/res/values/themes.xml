@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="is_light">true</bool>
+
+    <style name="Superfly" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:windowLightStatusBar">@bool/is_light</item>
+        <item name="android:windowLightNavigationBar">@bool/is_light</item>
+    </style>
+
+    <style name="OverlayMotion">
+        <item name="android:windowEnterAnimation">@anim/overlay_in</item>
+        <item name="android:windowExitAnimation">@anim/overlay_out</item>
+    </style>
+</resources>

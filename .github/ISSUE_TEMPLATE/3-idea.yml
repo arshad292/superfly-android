@@ -1,0 +1,15 @@
+name: Idea
+description: Something Superfly should do, or do better.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What would you like to be able to say or do?
+      placeholder: "“Read me my unread messages while I drive”"
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What happens when you try that today?

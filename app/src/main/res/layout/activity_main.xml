@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <app.superfly.Column
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="8dp"
+        android:paddingTop="8dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="24dp">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_hero">
+
+            <ImageView
+                android:id="@+id/parachute"
+                android:layout_width="152dp"
+                android:layout_height="152dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:importantForAccessibility="no"
+                android:rotation="10"
+                android:src="@drawable/ic_superfly" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="24dp"
+                android:paddingTop="104dp"
+                android:paddingEnd="24dp"
+                android:paddingBottom="24dp">
+
+                <TextView
+                    style="@style/Text.Headline"
+                    android:accessibilityHeading="true"
+                    android:text="@string/app_name"
+                    android:textColor="#FFFFFF" />
+
+                <TextView
+                    style="@style/Text.BodyLarge"
+                    android:layout_marginTop="4dp"
+                    android:breakStrategy="balanced"
+                    android:text="@string/setup_tagline"
+                    android:textColor="#FFFFFF" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <app.superfly.Steps
+            android:id="@+id/steps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:id="@+id/step_key"
+                style="@style/Step">
+
+                <LinearLayout style="@style/StepHeader">
+
+                    <FrameLayout
+                        style="@style/StepMark"
+                        android:background="@drawable/shape_key">
+
+                        <ImageView
+                            style="@style/StepIcon"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_key" />
+                    </FrameLayout>
+
+                    <TextView
+                        style="@style/StepTitle"
+                        android:text="@string/step_key" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/StepBody">
+
+                    <TextView
+                        style="@style/Text.Body"
+                        android:text="@string/step_key_help" />
+
+                    <LinearLayout
+                        android:id="@+id/key_form"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <EditText
+                            android:id="@+id/key_input"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp"
+                            android:background="@drawable/bg_field"
+                            android:fontFamily="sans-serif"
+                            android:hint="@string/step_key_hint"
+                            android:imeOptions="actionDone"
+                            android:importantForAutofill="no"
+                            android:inputType="textPassword"
+                            android:minHeight="56dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            android:textColor="@color/on_surface"
+                            android:textColorHint="@color/on_surface_variant"
+                            android:textSize="16sp" />
+
+                        <TextView
+                            android:id="@+id/key_problem"
+                            style="@style/Text.Body"
+                            android:layout_marginTop="8dp"
+                            android:accessibilityLiveRegion="polite"
+                            android:textColor="@color/error"
+                            android:visibility="gone" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="12dp">
+
+                            <Button
+                                android:id="@+id/key_save"
+                                style="@style/Button.Filled"
+                                android:text="@string/step_key_save" />
+
+                            <Button
+                                android:id="@+id/key_get"
+                                style="@style/Button.Text"
+                                android:layout_marginStart="8dp"
+                                android:text="@string/step_key_get" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <Button
+                        android:id="@+id/key_replace"
+                        style="@style/Button.Text"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/step_key_replace"
+                        android:visibility="gone" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/step_mic"
+                style="@style/Step">
+
+                <LinearLayout style="@style/StepHeader">
+
+                    <FrameLayout
+                        style="@style/StepMark"
+                        android:background="@drawable/shape_mic">
+
+                        <ImageView
+                            style="@style/StepIcon"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_mic" />
+                    </FrameLayout>
+
+                    <TextView
+                        style="@style/StepTitle"
+                        android:text="@string/step_mic" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/StepBody">
+
+                    <TextView
+                        style="@style/Text.Body"
+                        android:text="@string/step_mic_help" />
+
+                    <Button
+                        android:id="@+id/mic_allow"
+                        style="@style/Button.Filled"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/step_mic_action" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/step_control"
+                style="@style/Step">
+
+                <LinearLayout style="@style/StepHeader">
+
+                    <FrameLayout
+                        style="@style/StepMark"
+                        android:background="@drawable/shape_control">
+
+                        <ImageView
+                            style="@style/StepIcon"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_pointer" />
+                    </FrameLayout>
+
+                    <TextView
+                        style="@style/StepTitle"
+                        android:text="@string/step_control" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/StepBody">
+
+                    <TextView
+                        style="@style/Text.Body"
+                        android:text="@string/step_control_help" />
+
+                    <LinearLayout
+                        android:id="@+id/control_form"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            style="@style/Text.Body"
+                            android:layout_marginTop="8dp"
+                            android:text="@string/step_control_restricted" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp">
+
+                            <Button
+                                android:id="@+id/control_open"
+                                style="@style/Button.Filled"
+                                android:text="@string/step_control_action" />
+
+                            <Button
+                                android:id="@+id/control_app_info"
+                                style="@style/Button.Text"
+                                android:layout_marginStart="8dp"
+                                android:text="@string/step_control_app_info" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/step_assist"
+                style="@style/Step">
+
+                <LinearLayout style="@style/StepHeader">
+
+                    <FrameLayout
+                        style="@style/StepMark"
+                        android:background="@drawable/shape_power">
+
+                        <ImageView
+                            style="@style/StepIcon"
+                            android:importantForAccessibility="no"
+                            android:src="@drawable/ic_power" />
+                    </FrameLayout>
+
+                    <TextView
+                        style="@style/StepTitle"
+                        android:text="@string/step_assist" />
+                </LinearLayout>
+
+                <LinearLayout style="@style/StepBody">
+
+                    <TextView
+                        style="@style/Text.Body"
+                        android:text="@string/step_assist_help" />
+
+                    <Button
+                        android:id="@+id/assist_open"
+                        style="@style/Button.Filled"
+                        android:layout_marginTop="16dp"
+                        android:text="@string/step_assist_action" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_ready"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:visibility="gone">
+
+                <TextView
+                    style="@style/Text.Title"
+                    android:accessibilityHeading="true"
+                    android:text="@string/ready_title"
+                    android:textColor="@color/ink" />
+
+                <TextView
+                    style="@style/Text.BodyLarge"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/ready_body"
+                    android:textColor="@color/ink" />
+            </LinearLayout>
+        </app.superfly.Steps>
+    </app.superfly.Column>
+</ScrollView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Superfly's mark: a parachute, and someone hanging from it. It's made for the brand colour behind it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="0.9" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M3.4,12.2L12,20.3L20.6,12.2M9,11.6L12,20.3L15,11.6" />
+    <path android:fillColor="@color/coral" android:pathData="M3,11.5a9,9 0 0 1 9,-9C10,4 9,7.5 9,11.5q-3,-2 -6,0z" />
+    <path android:fillColor="@color/amber" android:pathData="M12,2.5C10,4 9,7.5 9,11.5q3,-2 6,0C15,7.5 14,4 12,2.5z" />
+    <path android:fillColor="@color/mint" android:pathData="M21,11.5a9,9 0 0 0 -9,-9C14,4 15,7.5 15,11.5q3,-2 6,0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M10.1,20.3a1.9,1.9 0 1 0 3.8,0a1.9,1.9 0 1 0 -3.8,0z" />
+</vector>

@@ -1,0 +1,32 @@
+name: Something's wrong
+description: Superfly did the wrong thing, got stuck or stopped.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Check screenshots and recordings for private messages, names and your API key before you add them.
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask for?
+      description: Your words, as closely as you remember, and the app you were in.
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options: [Every time, Sometimes, Once so far]
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 8, Android 15
+    validations:
+      required: true

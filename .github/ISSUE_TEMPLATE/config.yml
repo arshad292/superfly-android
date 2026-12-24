@@ -1,0 +1,7 @@
+contact_links:
+  - name: Question or idea to talk over
+    url: https://github.com/arshad292/superfly-android/discussions
+    about: Ask, suggest, or show what you did with it.
+  - name: Security problem
+    url: https://github.com/arshad292/superfly-android/security/advisories/new
+    about: Please report it privately, not in an issue.

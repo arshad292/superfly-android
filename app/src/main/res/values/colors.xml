@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Bright enough for ink on top of any of them, and the same day and night. -->
+    <color name="violet">#5B2ACA</color>
+    <color name="lavender">#CCB6FD</color>
+    <color name="coral">#FE9592</color>
+    <color name="amber">#FFC83E</color>
+    <color name="mint">#77EBBE</color>
+    <color name="ink">#1D1144</color>
+
+    <!-- What they stand for. -->
+    <color name="brand">@color/violet</color>
+    <color name="voice">@color/coral</color>
+    <color name="pointer">@color/amber</color>
+    <color name="ready">@color/amber</color>
+
+    <!-- Everything else, by the names of Material 3's roles. values-night has these in the dark. -->
+    <color name="primary">@color/violet</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="surface">#FEF7FF</color>
+    <color name="surface_container">#F3EDF7</color>
+    <color name="surface_container_highest">#E6E0E9</color>
+    <color name="on_surface">#1D1B20</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="outline">#79747E</color>
+    <color name="outline_variant">#CAC4D0</color>
+    <color name="error">#B3261E</color>
+</resources>

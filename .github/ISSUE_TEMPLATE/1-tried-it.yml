@@ -1,0 +1,29 @@
+name: I tried it on my phone
+description: Say how it went, including if everything worked. This is the most useful report there is.
+title: "Tried on: "
+labels: [tried it]
+body:
+  - type: input
+    id: phone
+    attributes:
+      label: Phone
+      placeholder: Pixel 8
+    validations:
+      required: true
+  - type: input
+    id: android
+    attributes:
+      label: Android version
+      description: In Settings, under About phone.
+      placeholder: "15"
+    validations:
+      required: true
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked?
+      description: What you asked for, and in which apps.
+  - type: textarea
+    id: failed
+    attributes:
+      label: What didn't?
